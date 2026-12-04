@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 // Smooth scrolling for in-page navigation
 document.querySelectorAll('a[href^="#"]').forEach((link) => {
     link.addEventListener("click", (event) => {
@@ -93,3 +94,6 @@ document.addEventListener("keydown", (event) => {
         closeProjectModal();
     }
 });
+=======
+document.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',e=>{const target=document.querySelector(link.getAttribute('href'));if(target){e.preventDefault();target.scrollIntoView({behavior:'smooth'});}}));
+>>>>>>> 490a1d7af48ceb9c8d10eb9404fc28dfc45a205d
